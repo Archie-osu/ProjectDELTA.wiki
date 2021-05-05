@@ -10,21 +10,20 @@ Let's start with the basics - creating and registering a callback.
 
 **IMPORTANT: All callback functions must have the same prototype.**
 
-`void ExampleCallback(RValue** ppResult, int* pArgCount, RValue** ppArgs);`
+`void __cdecl ExampleCallback(std::vector<RValue*> vecArgs);`
 
-If you're using the `FRAME_BEGIN` or `FRAME_END` callback type, all these arguments will (and must) be zero.
+If you're using the `FRAME_BEGIN` or `FRAME_END` callback type, all these arguments will be zero.
 
 You should also refrain from accessing the pointers, as that may generate unhandled memory access violations.
 
 Assuming all callbacks will be called on the current frame, the callbacks will be called in this order:
 
-1. `SCRIPT_EXEC_BEGIN`
-2. `DRAW_BEGIN`
-3. `DRAW_END`
-4. `SCRIPT_EXEC_END`
-5. `FRAME_BEGIN`
-6. `FRAME_END`
+1. `VMEXEC_BEGIN`
+2. `VMEXEC_END`
+3. `FRAME_BEGIN`
+4. `FRAME_RENDER`
+4. `FRAME_END`
 
-You may use the `gDelta.CallbackManager` object to register and unregister your callbacks.
+You may use the `Void.CallbackManager` object to register and unregister your callbacks.
 
-This global object is available to anything including the `PD.hpp` file.
+This global object is available to anything including the `Void.hpp` file.
