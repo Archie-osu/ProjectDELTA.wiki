@@ -7,7 +7,7 @@ So, you want to create your own scripts?
 
 It's simple. First, test the functionality of the console by ``dbg-echo <some text>``, the console should then display ``<some text>``.
 
-If you know if the Lua VM works, you can try calling a game function. The simplest ones to call are the ones without arguments.
+If you know the Lua VM works, you can try calling a game function. The simplest ones to call are the ones without arguments.
 
 If you have a function that takes no arguments, you can call it from the Lua script by doing ``call_fn("function_name")``, where ``function_name`` can be anything, like ``room_goto_next``.
 ***
