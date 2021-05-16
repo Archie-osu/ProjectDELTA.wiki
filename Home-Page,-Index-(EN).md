@@ -9,15 +9,12 @@ This wiki shall be updated with every major release (if I get around to it, or s
 Keep in mind this is very WIP, so the majority of articles are unfinished.
 
 # Index
-- [C++ Documentation](#cpp-docs)
-  - [File structure](#cpp-file-structure)
-  - [Creating custom UI presets in C++](#cpp-custom-presets)
+- [C++ Documentation](#c-documentation)
+  - [File structure](#file-structure)
+  - [Creating custom UI presets in C++](#custom-ui-presets)
 
 
-- [Lua API Documentation](#lua-docs)
-  - [Using game functions](#lua-gamefunctions)
-  - [Script Hooks](#lua-scripthooks)
-  - [Callbacks](#lua-callbacks)
+- [Lua API Documentation](#lua-api-documentation)
 
 ----
 
@@ -47,3 +44,12 @@ We begin in the "PD" folder, as the dependencies aren't really that hard to gras
   - **Structs** - Everything exclusive to GameMaker resides here, including all data structures.
 
 - **UI** - Everything related to the front-end of Project DELTA (the stuff you can actually see) is here.
+
+### Creating custom UI presets
+
+TODO
+
+# Lua API Documentation
+## Lua Functions
+  - [call_fn](https://github.com/Archie-osu/ProjectDELTA/wiki/Lua---call_fn-function-(EN))
+  - [create_obj](https://github.com/Archie-osu/ProjectDELTA/wiki/Lua---create_obj-function)
