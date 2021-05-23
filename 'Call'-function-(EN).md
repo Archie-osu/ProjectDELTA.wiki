@@ -1,4 +1,4 @@
-# call_fn function
+# Call() function
 
 Calls a GameMaker: Studio function with user-supplied arguments and returns the result of the function.
 
