@@ -4,7 +4,7 @@ Runs your function before / after the game attempts to execute a script / object
 
 ## Syntax
 ```lua
-<void> Call(
+<void> HookFunction(
     <string / LCT> GameScript,
     <string> LuaFunctionName,
     <boolean> RunBeforeScript
