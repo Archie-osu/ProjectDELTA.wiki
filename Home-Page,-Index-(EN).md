@@ -51,5 +51,9 @@ TODO
 
 # Lua API Documentation
 ## Lua Functions
-  - [call_fn](https://github.com/Archie-osu/ProjectDELTA/wiki/Lua---call_fn-function-(EN))
-  - [create_obj](https://github.com/Archie-osu/ProjectDELTA/wiki/Lua---create_obj-function)
+  - [Call](https://github.com/Archie-osu/ProjectDELTA/wiki/'Call'-function-(EN))
+  - [CreateObject](https://github.com/Archie-osu/ProjectDELTA/wiki/'CreateObject'-function-(EN))
+  - [GetAssetID](https://github.com/Archie-osu/ProjectDELTA/wiki/'GetAssetID'-function-(EN))
+  - [GetGlobal](https://github.com/Archie-osu/ProjectDELTA/wiki/'GetGlobal'-function-(EN))
+  - [HookFunction](https://github.com/Archie-osu/ProjectDELTA/wiki/'HookFunction'-function-(EN))
+  - [SetGlobal](https://github.com/Archie-osu/ProjectDELTA/wiki/'SetGlobal'-function-(EN))
