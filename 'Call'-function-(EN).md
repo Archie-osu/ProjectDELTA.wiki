@@ -4,7 +4,7 @@ Calls a GameMaker: Studio function with user-supplied arguments and returns the 
 
 ## Syntax
 ```lua
-<yyvalue> Call(
+<RValue> Call(
     <string> FunctionName,
     <RValue?> OptionalArgs
 );
