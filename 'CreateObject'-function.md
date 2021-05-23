@@ -1,31 +1,31 @@
-# create_obj function
+# CreateObject function
 
 Creates an in-game object on user-specified coordinates.
 
 ## Syntax
 ```lua
-<yyvalue> create_obj(
-    <string> Name,
-    <real> PosX
-    <real> PosY
+<RValue> CreateObject(
+    <string> ObjectName,
+    <real> XCoord,
+    <real> YCoord
 );
 ```
 
 ## Parameters
 
-``Name``
+``ObjectName``
 
 Type: **String**
 
 The name of the object. Examples: ``obj_mysteryman``, ``obj_gasterblaster``.
 
-``PosX``
+``XCoord``
 
 Type: **Real Number**
 
 The X position (horizontal) of the created object.
 
-``PosY``
+``YCoord``
 
 Type: **Real Number**
 
@@ -33,7 +33,7 @@ The Y position (vertical) of the created object.
 
 ## Return Value
 
-Type: **YYValue**
+Type: **RValue**
 
 The instance ID of the created object.
 
@@ -41,6 +41,6 @@ You can use this ID with GameMaker functions like ``instance_destroy``.
 
 ## Example
 ```lua
-local id = create_obj("obj_savepoint", 340, 230); -- Create an obj_savepoint at { 340, 230 }, and save the instance ID in the "id" variable
-print(id.realval); -- Print the real value of the "id" YYValue. This is the created instance ID.
+local id = CreateObject("obj_savepoint", 340, 230); -- Create an obj_savepoint at { 340, 230 }, and save the instance ID in the "id" variable
+print(id.realval); -- Print the real value of the "id" RValue. This is the created instance ID.
 ```
