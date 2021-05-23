@@ -4,9 +4,9 @@ Calls a GameMaker: Studio function with user-supplied arguments and returns the 
 
 ## Syntax
 ```lua
-<yyvalue> call_fn(
-    <string> Name,
-    <yyvalue?> optionalArgs
+<yyvalue> Call(
+    <string> FunctionName,
+    <RValue?> OptionalArgs
 );
 ```
 
@@ -18,19 +18,19 @@ Type: **String**
 
 The name of the GameMaker function, as seen in the YoYoGames documentation. Examples: ``variable_instance_get``, ``window_set_fullscreen``.
 
-``optionalArgs``
+``OptionalArgs``
 
-Type: **YYValue array**
+Type: **RValues**
 
-Arguments which will get supplied to the called function, parsed from left-to-right.
+Arguments which will get supplied to the called function, parsed from left-to-right, separated by a comma.
 
 ## Return Value
 
-Type: **YYValue**
+Type: **RValue**
 
 The result of the GameMaker function. Use the ``kind`` member or view the YoYoGames documentation to view the return value for your specific function.
 
 ## Example
 ```lua
-call_fn("room_goto", yyvalue.new(67)); -- Call room_goto(67) - 67 is the first argument, and has to be a YYValue (hence the .new constructor)
+Call("room_goto", RValue(67)); -- Call room_goto(67) - 67 is the first argument, and has to be a RValue (hence the conversion to RValue)
 ```
