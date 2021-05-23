@@ -57,3 +57,4 @@ TODO
   - [GetGlobal](https://github.com/Archie-osu/ProjectDELTA/wiki/'GetGlobal'-function-(EN))
   - [HookFunction](https://github.com/Archie-osu/ProjectDELTA/wiki/'HookFunction'-function-(EN))
   - [SetGlobal](https://github.com/Archie-osu/ProjectDELTA/wiki/'SetGlobal'-function-(EN))
+  - [GetObjectInstances](https://github.com/Archie-osu/ProjectDELTA/wiki/'GetObjectInstances'-function-(EN))
